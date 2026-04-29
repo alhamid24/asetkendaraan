@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Aset Kendaraan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Manajemen Aset Kendaraan</h1>
+            <button class="btn-add">+ Tambah Kendaraan</button>
+        </header>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No. Plat</th>
+                        <th>Merk / Model</th>
+                        <th>Jenis</th>
+                        <th>Tahun</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B 1234 GGG</td>
+                        <td>Toyota Avanza</td>
+                        <td>Mobil</td>
+                        <td>2021</td>
+                        <td><span class="status available">Tersedia</span></td>
+                        <td>
+                            <a href="detail.html" class="btn-detail">Detail</a>
+                            <button class="btn-delete" onclick="return confirm('Hapus aset ini?')">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>D 5678 VVV</td>
+                        <td>Honda Vario</td>
+                        <td>Motor</td>
+                        <td>2022</td>
+                        <td><span class="status in-use">Dipakai</span></td>
+                        <td>
+                            <a href="detail.html" class="btn-detail">Detail</a>
+                            <button class="btn-delete" onclick="return confirm('Hapus aset ini?')">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>B 9999 SSS</td>
+                        <td>Mitsubishi Fuso</td>
+                        <td>Mobil</td>
+                        <td>2019</td>
+                        <td><span class="status service">Servis</span></td>
+                        <td>
+                            <a href="detail.html" class="btn-detail">Detail</a>
+                            <button class="btn-delete" onclick="return confirm('Hapus aset ini?')">Hapus</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>
